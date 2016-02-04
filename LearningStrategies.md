@@ -15,3 +15,5 @@ Problems with other systems:
 * Backoff is not exponential (enough)
 * More recent words should have more emphasis
 * There is a concept of "needs review" and not, but not an ordering of words by order of importance.  So, you have to wait until it comes "up for review" to get a focus on the word again.  And that is usually too late.
+* Don't use the same word twice in a row
+* If you know e.g. multiple choice, don't keep asking that - switch to writing (generalize for easier->harder learning progression)
